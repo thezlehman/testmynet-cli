@@ -16,7 +16,7 @@ A comprehensive CLI client for testing network performance using the excellent [
 
 ### From Source
 ```bash
-git clone https://github.com/yourusername/testmynet-cli.git
+git clone https://github.com/thezlehman/testmynet-cli.git
 cd testmynet-cli
 go build
 ```
